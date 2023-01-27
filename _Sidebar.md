@@ -1,4 +1,53 @@
 ## [**Home**](https://github.com/LikeLion-VJS10/TAING10/wiki)
-## [**회의록**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-## [**이것저것**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-## [**하하하**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+## [**두번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+## [**세번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+## [**네번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+## 회의
+
+<details>
+<summary> 데일리 스크럼</summary>
+
+- [**2023년 1월 27일**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**2023년 1월 29일**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**2023년 1월 30일**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**2023년 1월 31일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 1일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 2일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 3일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 4일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 5일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 6일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 7일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 8일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 9일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**2023년 2월 10일**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+
+
+</details>
+  
+<details>
+<summary> 주간 스프린트 회의</summary>
+
+- [**첫번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**두번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**세번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**네번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+</details>
+
+<details>
+<summary> 주간 스프린트 회고</summary>
+
+- [**첫번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**두번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**세번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**네번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+</details>
+
+## Ground Rule
+
+- [git commit 규칙](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [git flow branch](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [styled components 스타일 관련 props 전달 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)
+
+
