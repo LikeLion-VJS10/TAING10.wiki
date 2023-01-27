@@ -50,9 +50,9 @@
 
 ## Ground Rule
 
-> [git commit 규칙](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-> [git flow branch](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+> [커밋 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
 > [코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-> [styled components 스타일 관련 props 전달 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)
+> [브랜치 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+> [eslint, prettier 등](https://github.com/LikeLion-VJS10/TAING10/wiki)
 
 
