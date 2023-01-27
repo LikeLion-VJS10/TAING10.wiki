@@ -33,10 +33,10 @@
 <details>
 <summary> 주간 스프린트 회의</summary>
 
-- [**첫번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**두번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**세번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**네번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**Week 1**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**Week 2**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**Week 3**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+- [**Week 4**](https://github.com/LikeLion-VJS10/TAING10/wiki)
 </details>
 
 <details>
