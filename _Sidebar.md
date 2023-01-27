@@ -50,9 +50,9 @@
 
 ## Ground Rule
 
-> [커밋 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-> [코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-> [브랜치 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-> [eslint, prettier 등](https://github.com/LikeLion-VJS10/TAING10/wiki)
+[커밋 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+[코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+[브랜치 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+[eslint, prettier 등](https://github.com/LikeLion-VJS10/TAING10/wiki)
 
 
