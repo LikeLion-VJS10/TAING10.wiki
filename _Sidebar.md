@@ -1,5 +1,5 @@
 ## [**Home**](https://github.com/LikeLion-VJS10/TAING10/wiki)
-## [**두번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+## [**BackLog**](https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549)  
 ## [**세번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
 ## [**네번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
 ## 회의
