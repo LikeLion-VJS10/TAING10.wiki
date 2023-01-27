@@ -1,5 +1,6 @@
-> Wiki페이지에 오신걸 환영합니다 😄<br>
-> 123123
+# 멋쟁이사자처럼 FE 4기- _TAING10_
+Wiki페이지에 오신걸 환영합니다 😄<br>
+123123
 
 # 구성원
 1. 강수영
@@ -21,7 +22,7 @@
 |&nbsp;&nbsp;일&nbsp;&nbsp;|&nbsp;&nbsp;월&nbsp;&nbsp;|&nbsp;&nbsp;화&nbsp;&nbsp;|&nbsp;&nbsp;수&nbsp;&nbsp;|&nbsp;&nbsp;목&nbsp;&nbsp;|&nbsp;&nbsp;금&nbsp;&nbsp;|&nbsp;&nbsp;토&nbsp;&nbsp;|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |||| 1 | 2 | 3 | 4 |
-|5|6|7|8|**9**|||
+|5|6|7|8|9|||
 
 # 스프린트 회의
 
