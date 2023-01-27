@@ -1,9 +1,9 @@
 # [Home](https://github.com/LikeLion-VJS10/TAING10/wiki)
-<a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">BackLog</a> 
+#### <a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">BackLog</a> 
 
-<a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">세번째 제목</a> 
+#### <a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">세번째 제목</a> 
 
-<a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">네번째 제목</a>
+#### <a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">네번째 제목</a>
  
 ## 회의
 
@@ -48,9 +48,9 @@
 
 ## Ground Rule
 
-- [x] [git commit 규칙](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [x] [git flow branch](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [x] [코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [x] [styled components 스타일 관련 props 전달 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)
+> [git commit 규칙](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+> [git flow branch](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+> [코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+> [styled components 스타일 관련 props 전달 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)
 
 
