@@ -33,19 +33,17 @@
 <details>
 <summary> 주간 스프린트 회의</summary>
 
-- [**Week 1**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**Week 2**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**Week 3**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**Week 4**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**Week 1**](https://github.com/LikeLion-VJS10/TAING10/wiki/%ED%9A%8C%EC%9D%98---Week-1)  
+- [**Week 2**](https://github.com/LikeLion-VJS10/TAING10/wiki/%ED%9A%8C%EC%9D%98---Week-2)  
+
 </details>
 
 <details>
 <summary> 주간 스프린트 회고</summary>
 
-- [**첫번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**두번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**세번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-- [**네번째**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+- [**Week 1**](https://github.com/LikeLion-VJS10/TAING10/wiki/%ED%9A%8C%EA%B3%A0---Week-1)  
+- [**Week 2**](https://github.com/LikeLion-VJS10/TAING10/wiki/%ED%9A%8C%EA%B3%A0---Week-2)  
+
 </details>
 
 ## Ground Rule
