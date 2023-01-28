@@ -12,7 +12,6 @@
 <details>
 <summary> 데일리 스크럼</summary>
 
-- [**템플릿**](https://github.com/LikeLion-VJS10/TAING10/wiki/daily-scrum-template)  
 - [**2023년 1월 27일**](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-27%EC%9D%BC)  
 - [**2023년 1월 28일**](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-28%EC%9D%BC)  
 - [**2023년 1월 29일**](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-29%EC%9D%BC)  
