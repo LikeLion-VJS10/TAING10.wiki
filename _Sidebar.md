@@ -42,6 +42,7 @@
 <details>
 <summary> 주간 스프린트 회고</summary>
 
+- [**템플릿**](https://github.com/LikeLion-VJS10/TAING10/wiki/Weekly-Sprint-template)  
 - [**Week 1**](https://github.com/LikeLion-VJS10/TAING10/wiki/%ED%9A%8C%EA%B3%A0---Week-1)  
 - [**Week 2**](https://github.com/LikeLion-VJS10/TAING10/wiki/%ED%9A%8C%EA%B3%A0---Week-2)  
 
