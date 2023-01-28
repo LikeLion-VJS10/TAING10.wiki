@@ -7,7 +7,7 @@
 
 #### <a href="https://www.naver.com" target="_blank">네번째 페이지</a>
  
-## 회의
+## Progress
 
 <details>
 <summary> 데일리 스크럼</summary>
