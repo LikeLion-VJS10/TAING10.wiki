@@ -1,10 +1,9 @@
-> VJS10_TAING프로젝트의 Wiki페이지에 오신걸 환영합니다 😄 소중한 성취와 우아한 실패의 기록을 남기는 공간입니다.   
+> VJS10_TAING프로젝트의 Wiki페이지에 오신걸 환영합니다 😄 성취의 과정과 우아한 실패의 기록을 남기는 공간입니다.   
 <br>
 
 # 구성원
 |------사진------|------사진------|------사진------|------사진------|------사진------|
 |:--:|:--:|:--:|:--:|:--:|
-|대장|행동대장|롤대장|꿀보이스|재야의고수|
 |**강수영**|**김진섭**|**심유선**|**안승지**|**장재우**|
 <br>
 
@@ -14,22 +13,17 @@
 > 웹 표준, 시멘틱 마크업, 웹 접근성, SEO, 성능 최적화, 코드품질 관리를 통해 하드 스킬을 다지고,
 
 > 백로그 작성, 팀 규칙과 컨벤션 설정, 협업과 이슈해결을 통해 소프트 스킬을 한층 더 높이고자 합니다.
-
-# 데일리 스크럼
-> 1/29(일)를 시작으로, 매일 아침 오전 9시에 팀 전원이 모여 진행합니다.(15분 권장) 
+<br>
+# 주요 일정
+> 데일리 스크럼은 1/29(일)를 시작으로, 매일 아침 오전 9시에 팀 전원이 모여 진행합니다.(15분 권장) 
 <br>
 
-**1월**
+**일정**
 |&nbsp;&nbsp;일&nbsp;&nbsp;|&nbsp;&nbsp;월&nbsp;&nbsp;|&nbsp;&nbsp;화&nbsp;&nbsp;|&nbsp;&nbsp;수&nbsp;&nbsp;|&nbsp;&nbsp;목&nbsp;&nbsp;|&nbsp;&nbsp;금&nbsp;&nbsp;|&nbsp;&nbsp;토&nbsp;&nbsp;|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-||||||[27](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-27%EC%9D%BC)|28|
-|[29](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-29%EC%9D%BC)|[30](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-30%EC%9D%BC)|[31](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC)|||||
-
-**2월**
-|&nbsp;&nbsp;일&nbsp;&nbsp;|&nbsp;&nbsp;월&nbsp;&nbsp;|&nbsp;&nbsp;화&nbsp;&nbsp;|&nbsp;&nbsp;수&nbsp;&nbsp;|&nbsp;&nbsp;목&nbsp;&nbsp;|&nbsp;&nbsp;금&nbsp;&nbsp;|&nbsp;&nbsp;토&nbsp;&nbsp;|
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|||| [1](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-1%EC%9D%BC) | [2](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-2%EC%9D%BC) | [3](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-3%EC%9D%BC) | 4 |
-|[5](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-5%EC%9D%BC)|[6](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-6%EC%9D%BC)|[7](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-7%EC%9D%BC)|[8](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-8%EC%9D%BC)|[9](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-9%EC%9D%BC)|||
+||||||[1/27 <br> 첫모임 <br> &nbsp;](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-27%EC%9D%BC)|1/28 <br>&nbsp; <br> &nbsp; |
+|[1/29 <br> 첫scr <br> sprt1계획](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-29%EC%9D%BC)|[1/30 <br> &nbsp; <br> &nbsp;  ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-30%EC%9D%BC)|[1/31 <br> &nbsp; <br> &nbsp; ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-1%EC%9B%94-31%EC%9D%BC)|[2/1 <br> &nbsp; <br> &nbsp; ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-1%EC%9D%BC) | [2/2 <br> 회고1 <br> sprt2계획 ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-2%EC%9D%BC) | [2/3 <br> &nbsp; <br> &nbsp;](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-3%EC%9D%BC) | 2/4 <br> &nbsp; <br> &nbsp;  |
+|[2/5 <br> 최종 <br> &nbsp; ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-5%EC%9D%BC)|[2/6 <br> 보완 <br> &nbsp; ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-6%EC%9D%BC)|[2/7 <br> 보완 <br> &nbsp;](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-7%EC%9D%BC)|[2/8 <br> 회고2 <br> 발표준비](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-8%EC%9D%BC)|[2/9 <br> 발표 <br> &nbsp; ](https://github.com/LikeLion-VJS10/TAING10/wiki/2023%EB%85%84-2%EC%9B%94-9%EC%9D%BC)|||
 <br>
 
 # 주간 스프린트 회의
