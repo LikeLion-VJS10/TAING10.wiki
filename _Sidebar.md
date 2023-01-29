@@ -52,7 +52,7 @@
 ## Ground Rule
 
 [커밋 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
-[코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
+[코딩 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [브랜치 컨벤션](https://github.com/LikeLion-VJS10/TAING10/wiki)  
 [eslint, prettier 등](https://github.com/LikeLion-VJS10/TAING10/wiki)
 
