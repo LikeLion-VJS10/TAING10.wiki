@@ -1,4 +1,4 @@
-# [Home](https://github.com/LikeLion-VJS10/TAING10/wiki)
+# [Home](https://github.com/LikeLion-VJS10/TAING10/wiki/%EB%B0%94%EB%8B%90%EB%9D%BC%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-LAB10)
 #### <a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">BackLog</a> 
 
 #### <a href="https://www.naver.com" target="_blank">두번째 페이지</a>
