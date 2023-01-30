@@ -31,7 +31,7 @@ npm i -D prettier
 
 ```bash
 $ npm i -D eslint-config-prettier eslint-plugin-prettier
-						**// 충돌할 설정을 비활성화   //코드를 포맷할 때 prettier를 사용하게 만든다**
+	**// 충돌할 설정을 비활성화   //코드를 포맷할 때 prettier를 사용하게 만든다**
 ```
 
 ### ESLint와 통합 및 충돌방지를 위한 설정 2
@@ -77,9 +77,9 @@ VSCode의 Setting.json으로 들어가 다음과 같은 항목이 있는지 확�
 2. `VSCode`의 **`setting.json`** 파일에 아래 내용을 작성합니다.
 
 ```json
-// 파일을 저장할 때마다 `eslint` 규칙에 따라 자동으로 코드를 수정
+// 파일을 저장할 때마다 eslint 규칙에 따라 자동으로 코드를 수정
 "editor.codeActionsOnSave": { "source.fixAll.eslint": true },
-// `prettier`를 기본 포맷터로 지정
+// prettier를 기본 포맷터로 지정
 "editor.defaultFormatter": "esbenp.prettier-vscode",
 // 파일을 저장할 때마다 포매팅 실행
 "editor.formatOnSave": true,
