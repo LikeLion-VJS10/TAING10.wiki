@@ -55,7 +55,7 @@
 [**코딩 컨벤션**](https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)  
 [**브랜치 컨벤션**](https://github.com/LikeLion-VJS10/TAING10/wiki)  
 [**Eslint 설정**](https://github.com/LikeLion-VJS10/TAING10/wiki/ESLint-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)  
-[**Prettier 설정**](https://github.com/LikeLion-VJS10/TAING10/wiki)
+[**Prettier 설정**](https://github.com/LikeLion-VJS10/TAING10/wiki/Prettier-%EC%84%A4%EC%A0%95)
 
 
 
