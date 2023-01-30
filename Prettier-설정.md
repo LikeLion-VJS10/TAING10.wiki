@@ -93,6 +93,7 @@ VSCode의 Setting.json으로 들어가 다음과 같은 항목이 있는지 확�
 ---
 
 # Prettier 설정목록
+```
 {
   "arrowParens": "avoid", // 화살표 함수 괄호 사용 방식
   "bracketSpacing": false, // 객체 리터럴에서 괄호에 공백 삽입 여부 
@@ -124,3 +125,4 @@ VSCode의 Setting.json으로 들어가 다음과 같은 항목이 있는지 확�
     }
   ], // 특정 파일별로 옵션을 다르게 지정함, ESLint 방식 사용
 }
+```
