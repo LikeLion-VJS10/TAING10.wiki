@@ -5,7 +5,7 @@
 
 #### <a href="https://www.naver.com" target="_blank">세번째 페이지</a>
 
-#### <a href="https://www.naver.com" target="_blank">참고 링크</a>
+#### <a href="[https://www.naver.com" target="_blank](https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC)">참고 링크</a>
  
 ## Progress
 
