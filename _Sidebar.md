@@ -5,7 +5,7 @@
 
 #### <a href="https://www.naver.com" target="_blank">세번째 페이지</a>
 
-#### <a href="https://www.naver.com" target="_blank">네번째 페이지</a>
+#### <a href="https://www.naver.com" target="_blank">참고 링크</a>
  
 ## Progress
 
