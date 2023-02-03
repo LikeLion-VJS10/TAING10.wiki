@@ -1,9 +1,9 @@
 # [Home](https://github.com/LikeLion-VJS10/TAING10/wiki)
 #### <a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">BackLog</a> 
 
-#### <a href="https://www.naver.com" target="_blank">두번째 페이지</a>
+#### <a href="https://www.naver.com" target="_blank">임시 페이지1</a>
 
-#### <a href="https://www.naver.com" target="_blank">세번째 페이지</a>
+#### <a href="https://www.naver.com" target="_blank">임시 페이지2</a>
 
 #### <a href="https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC">참고 링크</a>
  
