@@ -1,5 +1,5 @@
 # [Home](https://github.com/LikeLion-VJS10/TAING10/wiki)
-#### <a href="https://docs.google.com/spreadsheets/d/1gJp2riR2c2p-w6fUo6JbLFtu6XtoZpcmu71-B7ug_pI/edit#gid=920466549" target="_blank">BackLog</a> 
+#### <a href="https://excessive-guavaberry-a83.notion.site/559492587eab460c8533f3b26c95ed94?v=7144eca7ec424344be294d318cb5d96a" target="_blank">BackLog</a> 
 
 #### <a href="https://www.naver.com" target="_blank">임시 페이지1</a>
 
