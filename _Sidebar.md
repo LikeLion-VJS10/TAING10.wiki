@@ -5,8 +5,6 @@
 
 #### <a href="https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC">📌 기타 참고 링크</a>
 
-#### <a href="https://www.naver.com" target="_blank">임시 페이지2</a>
-
  
 ## Progress
 
