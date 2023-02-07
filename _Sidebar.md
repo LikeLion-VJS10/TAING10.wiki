@@ -1,9 +1,9 @@
 # [Home](https://github.com/LikeLion-VJS10/TAING10/wiki)
 #### <a href="https://excessive-guavaberry-a83.notion.site/559492587eab460c8533f3b26c95ed94?v=7144eca7ec424344be294d318cb5d96a" target="_blank">BackLog</a> 
 
-#### <a href="https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC">참고 링크</a>
-
 #### <a href="https://www.naver.com" target="_blank">임시 페이지1</a>
+
+#### <a href="https://github.com/LikeLion-VJS10/TAING10/wiki/%EC%B0%B8%EA%B3%A0-%EB%A7%81%ED%81%AC">기타 참고 링크</a>
 
 #### <a href="https://www.naver.com" target="_blank">임시 페이지2</a>
 
